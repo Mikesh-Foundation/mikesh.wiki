@@ -1,4 +1,5 @@
-Rust code, which makes most of the mikesh package, is diveded into following "sub-packages":
-* [endf](ENDF_Subpackage) - sub-package for working with ENDF files
-* [aether](Aether_Subpackage) - sub-package responsible for comunication with [mikesh-server](https://github.com/Mikesh-Foundation/mikesh-server)
+Entire library is devided into following classes:
+* [NSpectrum](spectrum_class)
+* [XSection](cross_section_class)
+* [AEther](aether_class)
 
