@@ -12,7 +12,7 @@ For i = 1 the linear interpolation is given by eqations
 
 $$a_{1} \cdot E_{1}^{UP} + b_{1} = a_{2}^{1/2} \cdot E_{2}^{DW} + b_{2}^{1/2}$$
 
-$$\Phi_i = a_1 \cdot  E_i^{MD} + b_1$$
+$$\Phi_1 = a_1 \cdot  E_1^{MD} + b_1$$
 
 For i = n the linear interpolation is given by eqations
 
