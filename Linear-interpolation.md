@@ -7,3 +7,15 @@ $$a_{i}^{2/2} \cdot E_{i}^{UP} + b_{i}^{2/2} = a_{i+1}^{1/2} \cdot E_{i+1}^{DW} 
 $$\frac{{E_{i}^{MD}}^{2} - {E_{i}^{DW}}^{2}}{2} \cdot a_{i}^{1/2} + (E_{i}^{MD} - E_{i}^{DW}) \cdot b_{i}^{1/2} + \frac{{E_i^{UP}}^2 - {E_i^{MD}}^{2}}{2} \cdot a_i^{2/2} + (E_i^{UP} - E_i^{MD}) \cdot b_i^{2/2} = \Phi_i \cdot (E_i^{UP} - E_i^{DW})$$
 
 $$a_{i}^{1/2} \cdot E_{i}^{MD} + b_{i}^{1/2} = a_{i}^{2/2} \cdot E_{i}^{MD} + b_{i}^{2/2}$$
+
+For i = 1 the linear interpolation is given by eqations
+
+$$a_{1} \cdot E_{1}^{UP} + b_{1} = a_{2}^{1/2} \cdot E_{2}^{DW} + b_{2}^{1/2}$$
+
+$$\Phi_i = a_1 \cdot  E_i^{MD} + b_1$$
+
+For i = n the linear interpolation is given by eqations
+
+$$a_{n} \cdot E_{n}^{DW} + b_{n} = a_{n-1}^{2/2} \cdot E_{n-1}^{UP} + b_{n-1}^{2/2}$$
+
+$$\Phi_n = a_n \cdot  E_n^{MD} + b_n$$
