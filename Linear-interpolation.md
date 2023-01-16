@@ -6,6 +6,14 @@ $$\frac{{E_{i}^{MD}}^{2} - {E_{i}^{DW}}^{2}}{2} \cdot a_{i}^{1/2} + (E_{i}^{MD} 
 
 $$a_{i}^{1/2} \cdot E_{i}^{MD} + b_{i}^{1/2} = a_{i}^{2/2} \cdot E_{i}^{MD} + b_{i}^{2/2}$$
 
+If $(\Phi_i \geq \Phi_{i-1} \land \Phi_i \leq \Phi_{i+1}) \lor (\Phi_i \leq \Phi_{i-1} \land \Phi_i \geq \Phi_{i+1}):$
+
+$$a_i^{1/2} = a_i^{2/2}$$
+
+else:
+
+$$a_i^{1/2} = -a_i^{2/2}$$
+
 For i = 1 the linear interpolation is given by eqations
 
 $$a_{1} \cdot E_{1}^{UP} + b_{1} = a_{2}^{1/2} \cdot E_{2}^{DW} + b_{2}^{1/2}$$
