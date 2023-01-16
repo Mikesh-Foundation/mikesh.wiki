@@ -1,4 +1,4 @@
-For energy group i (where i > 1 and i < n, n beeing the number of energy groups in the spectrum) the linear interpolation is given by following eqations
+For energy group i (where i > 1) the linear interpolation is given by following eqations
 
 $$a_{i-1}^{2/2} \cdot E_{i-1}^{UP} + b_{i-1}^{2/2} = a_{i}^{1/2} \cdot E_{i}^{DW} + b_{i}^{1/2}$$
 
@@ -16,12 +16,16 @@ $$a_i^{1/2} = -a_i^{2/2}$$
 
 For i = 1 the linear interpolation is given by eqations
 
-$$a_{1} \cdot E_{1}^{UP} + b_{1} = a_{2}^{1/2} \cdot E_{2}^{DW} + b_{2}^{1/2}$$
+$$a_{1}^{2/2} \cdot E_{1}^{UP} + b_{1}^{2/2} = a_{2}^{1/2} \cdot E_{2}^{DW} + b_{2}^{1/2}$$
 
 $$\Phi_1 = a_1 \cdot  E_1^{MD} + b_1$$
 
-For i = n the linear interpolation is given by eqations
+Entire system of equations can be written as following matrix:
 
-$$a_{n} \cdot E_{n}^{DW} + b_{n} = a_{n-1}^{2/2} \cdot E_{n-1}^{UP} + b_{n-1}^{2/2}$$
-
-$$\Phi_n = a_n \cdot  E_n^{MD} + b_n$$
+$$
+\left(\begin{array}{cccc|c}
+a_{1}^{2/2} \cdot E_{1}^{UP} & b_{1}^{2/2} & -a_{2}^{1/2} \cdot E_{2}^{DW} & -b_{2}^{1/2} & 0 \\
+a_1^{2/2} \cdot  E_1^{MD} & b_1^{2/2} & 0 & 0 & \Phi_1 \\
+a_{1}^{2/2} \cdot E_{1}^{UP} & b_{1}^{2/2} & -a_{2}^{1/2} \cdot E_{2}^{DW} & -b_{2}^{1/2} & 0
+\end{array}\right)
+$$
